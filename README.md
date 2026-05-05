@@ -12,7 +12,7 @@ This project implements a full **CRISP-DM / POST-DS** pipeline (Costa & Aparicio
 
 ## Pipeline Architecture
 
-![Architecture Diagram](img/architecture_diagram.png)
+![Architecture Diagram](architecture_diagram.png)
 
 ```
 Eurostat CSVs (14 files · ~10 GB · ~60M rows)
