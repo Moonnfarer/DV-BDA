@@ -162,7 +162,8 @@ Baselines for Model 1: Random Forest Regressor and Linear Regression.
 ---
 
 ## Power BI Dashboards
-
+> **Download:** [EU_Trade_Analytics.pbix](https://drive.google.com/file/d/1zkr-_9JyzcUfGrgyIXYG6Ls3_DkYkAdD/view?usp=share_link) *(too large for GitHub)*
+> 
 Open `powerbi/EU_Trade_Analytics.pbix` in **Power BI Desktop**. The report connects to the 5 Parquet aggregations exported by Phase 9.
 
 | Dashboard | Description |
