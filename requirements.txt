@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# EU International Trade Analytics — Eurostat Comext Pipeline
+# Requirements & Environment
+# ─────────────────────────────────────────────────────────────────────────────
+#
+# Runtime: Google Colab (Python 3.10+)
+# PySpark is installed at session start via pip (see Phase 1 of the notebook).
+# All other libraries below are either pre-installed in Colab or installed
+# alongside PySpark in the setup cell.
+#
+# To reproduce locally, run:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Core — distributed processing
+pyspark>=3.4.0
+
+# Database — NoSQL export to MongoDB Atlas
+pymongo>=4.6.0
+dnspython>=2.4.0          # required by pymongo for SRV connection strings
+
+# Data manipulation & analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualisation (Phase 10 sanity-check charts)
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Notes
+# ─────────────────────────────────────────────────────────────────────────────
+# PySpark MLlib modules used (all included with pyspark):
+#   pyspark.ml.feature     — VectorAssembler, StringIndexer, StandardScaler
+#   pyspark.ml.regression  — GBTRegressor, RandomForestRegressor, LinearRegression
+#   pyspark.ml.clustering  — KMeans
+#   pyspark.ml.classification — RandomForestClassifier
+#   pyspark.ml.evaluation  — RegressionEvaluator, ClusteringEvaluator,
+#                             MulticlassClassificationEvaluator,
+#                             BinaryClassificationEvaluator
+#   pyspark.sql.window     — Window functions for market share calculation
+#   pyspark.sql.functions  — col, expr, when, log1p, quarter, trim, regexp_replace,
+#                             to_date, concat, lpad, coalesce, sum, avg, stddev, count
+#
+# Google Colab built-ins (no install needed):
+#   google.colab           — drive mount
+#   glob, os               — file system utilities

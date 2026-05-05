@@ -1,0 +1,319 @@
+0001	01/01/1976	31/12/1996	France      
+0001	01/01/1997	31/12/2500	France
+0002	01/01/1976	31/12/1998	Belgium and Luxembourg
+0003	01/01/1976	31/12/2500	Netherlands 
+0004	01/01/1976	31/12/1990	Germany
+0004	01/01/1991	31/12/2500	Germany
+0005	01/01/1976	31/12/1993	Italy       
+0005	01/01/1994	31/12/2500	Italy
+0006	01/01/1976	31/12/2500	United Kingdom
+0007	01/01/1976	31/12/2500	Ireland     
+0008	01/01/1976	31/12/2500	Denmark     
+0009	01/01/1981	31/12/2500	Greece      
+0010	01/01/1986	31/12/2500	Portugal    
+0011	01/01/1986	31/12/1996	Spain       
+0011	01/01/1997	31/12/2500	Spain
+0015	01/01/2021	31/12/2500	United Kingdom (Northern Ireland)
+0016	01/01/2021	31/12/2500	United Kingdom (excluding Northern Ireland)
+0017	01/01/1999	31/12/2500	Belgium
+0018	01/01/1999	31/12/2500	Luxembourg
+0021	01/01/1986	31/12/1996	Canary Islands
+0021	01/01/1999	31/12/2500	Ceuta
+0022	01/01/1986	31/12/1998	Ceuta and Mellila
+0023	01/01/1999	31/12/2500	Melilla
+0024	01/01/1976	31/12/2500	Iceland     
+0025	01/01/1976	31/12/1992	Faroe Islands
+0027	01/01/1995	31/12/1996	Svalbard
+0028	01/01/1976	31/12/1994	Norway      
+0028	01/01/1995	31/12/1996	Norway
+0028	01/01/1997	31/12/2500	Norway
+0030	01/01/1976	31/12/2500	Sweden      
+0032	01/01/1976	31/12/2500	Finland     
+0036	01/01/1976	31/12/1994	Switzerland 
+0037	01/01/1995	31/12/2500	Liechtenstein
+0038	01/01/1976	31/12/2500	Austria     
+0039	01/01/1995	31/12/2500	Switzerland
+0041	01/01/1993	31/12/2500	Faroe Islands
+0043	01/01/1976	31/12/2500	Andorra     
+0044	01/01/1976	31/12/2500	Gibraltar   
+0045	01/01/1976	31/12/2500	Holy See (Vatican City State)
+0046	01/01/1976	31/12/2500	Malta       
+0047	01/01/1994	31/12/2500	San Marino  
+0048	01/01/1976	31/12/1991	Yugoslavia  
+0048	01/01/1992	31/12/1992	Yugoslavia
+0052	01/01/1976	31/12/2500	Türkiye   
+0053	01/01/1992	31/12/1992	Estonia     
+0053	01/01/1993	31/12/2500	Estonia
+0054	01/01/1992	31/12/1992	Latvia      
+0054	01/01/1993	31/12/2500	Latvia
+0055	01/01/1992	31/12/1992	Lithuania   
+0055	01/01/1993	31/12/2500	Lithuania
+0056	01/01/1976	31/12/1991	Soviet Union
+0056	01/01/1992	31/12/1992	Soviet Union
+0058	01/01/1976	31/12/1990	Germany, Democratic Republic of
+0060	01/01/1976	31/12/2500	Poland      
+0061	01/01/1993	31/12/2500	Czechia
+0062	01/01/1976	31/12/1992	Czechoslovakia
+0063	01/01/1993	31/12/2500	Slovakia
+0064	01/01/1976	31/12/2500	Hungary     
+0066	01/01/1976	31/12/2500	Romania     
+0068	01/01/1976	31/12/2500	Bulgaria    
+0070	01/01/1976	31/12/2500	Albania     
+0072	01/01/1992	31/12/1992	Ukraine     
+0072	01/01/1993	31/12/2500	Ukraine
+0073	01/01/1992	31/12/1992	Belarus     
+0073	01/01/1993	31/12/2500	Belarus
+0074	01/01/1992	31/12/1992	Moldova     
+0074	01/01/1993	31/12/2500	Moldova, Republic of
+0075	01/01/1992	31/12/1992	Russia      
+0075	01/01/1993	31/12/2500	Russian Federation
+0076	01/01/1992	31/12/1992	Georgia     
+0076	01/01/1993	31/12/2500	Georgia
+0077	01/01/1992	31/12/1992	Armenia     
+0077	01/01/1993	31/12/2500	Armenia
+0078	01/01/1992	31/12/1992	Azerbaijan  
+0078	01/01/1993	31/12/2500	Azerbaijan
+0079	01/01/1992	31/12/1992	Kazakhstan
+0079	01/01/1993	31/12/2500	Kazakhstan
+0080	01/01/1992	31/12/1992	Turkmenistan
+0080	01/01/1993	31/12/2500	Turkmenistan
+0081	01/01/1992	31/12/1992	Uzbekistan  
+0081	01/01/1993	31/12/2500	Uzbekistan
+0082	01/01/1992	31/12/1992	Tadjikistan 
+0082	01/01/1993	31/12/2500	Tajikistan
+0083	01/01/1992	31/12/1992	Kyrgyzystan
+0083	01/01/1993	31/12/2500	Kyrgyz, Republic
+0090	01/01/1992	31/12/1992	Yugoslavia  
+0091	01/01/1992	31/12/1992	Slovenia    
+0091	01/01/1993	31/12/2500	Slovenia
+0092	01/01/1992	31/12/1992	Croatia     
+0092	01/01/1993	31/12/2500	Croatia
+0093	01/01/1992	31/12/1992	Bosnia and Herzegovina
+0093	01/01/1993	31/12/2500	Bosnia and Herzegovina
+0094	01/01/1993	31/12/2005	Serbia and Montenegro
+0095	01/01/2005	31/12/2500	Kosovo
+0096	01/01/1993	31/12/2500	North Macedonia
+0097	01/01/2005	31/12/2500	Montenegro
+0098	01/01/2005	31/12/2500	Serbia
+0204	01/01/1976	31/12/2500	Morocco     
+0208	01/01/1976	31/12/2500	Algeria     
+0212	01/01/1976	31/12/2500	Tunisia     
+0216	01/01/1976	31/12/2500	Libya
+0220	01/01/1976	31/12/2500	Egypt       
+0224	01/01/1976	31/12/2500	Sudan       
+0225	01/01/2013	31/12/2500	South Sudan
+0228	01/01/1977	31/12/2500	Mauritania
+0229	01/01/2013	31/12/2500	Western Sahara
+0232	01/01/1976	31/12/2500	Mali        
+0236	01/01/1976	31/12/2500	Burkina Faso
+0240	01/01/1976	31/12/2500	Niger       
+0244	01/01/1976	31/12/2500	Chad        
+0247	01/01/1976	31/12/2500	Cape Verde  
+0248	01/01/1976	31/12/2500	Senegal     
+0252	01/01/1976	31/12/2500	Gambia      
+0257	01/01/1976	31/12/2500	Guinea-Bissau
+0260	01/01/1976	31/12/2500	Guinea
+0264	01/01/1976	31/12/2500	Sierra Leone
+0268	01/01/1976	31/12/2500	Liberia
+0272	01/01/1976	31/12/2500	Côte d'Ivoire
+0276	01/01/1976	31/12/2500	Ghana
+0280	01/01/1976	31/12/2500	Togo
+0284	01/01/1976	31/12/2500	Benin
+0288	01/01/1976	31/12/2500	Nigeria     
+0302	01/01/1976	31/12/2500	Cameroon    
+0306	01/01/1976	31/12/2500	Central African Republic
+0310	01/01/1976	31/12/2500	Equatorial Guinea
+0311	01/01/1976	31/12/2500	Sao Tome and Principe
+0314	01/01/1976	31/12/2500	Gabon       
+0318	01/01/1976	31/12/2500	Congo       
+0322	01/01/1976	31/12/2500	Congo,  Democratic Republic of
+0324	01/01/1976	31/12/2500	Rwanda
+0328	01/01/1976	31/12/2500	Burundi     
+0329	01/01/1976	31/12/2500	St Helena, Ascension and Tristan da Cunha
+0330	01/01/1976	31/12/2500	Angola      
+0334	01/01/1976	31/12/1993	Ethiopia    
+0334	01/01/1994	31/12/2500	Ethiopia
+0336	01/01/1994	31/12/2500	Eritrea     
+0338	01/01/1976	31/12/2500	Djibouti    
+0342	01/01/1976	31/12/2500	Somalia     
+0346	01/01/1976	31/12/2500	Kenya       
+0350	01/01/1976	31/12/2500	Uganda      
+0352	01/01/1976	31/12/2500	Tanzania
+0355	01/01/1976	31/12/2500	Seychelles  
+0357	01/01/1976	31/12/2500	British Indian Ocean Territory
+0366	01/01/1976	31/12/2500	Mozambique  
+0370	01/01/1976	31/12/2500	Madagascar  
+0372	01/01/1976	31/12/1996	Reunion     
+0373	01/01/1976	31/12/2500	Mauritius   
+0375	01/01/1977	31/12/2500	Comoros     
+0377	01/01/1977	31/12/2013	Mayotte     
+0378	01/01/1976	31/12/2500	Zambia      
+0382	01/01/1976	31/12/2500	Zimbabwe    
+0386	01/01/1976	31/12/2500	Malawi      
+0388	01/01/1990	31/12/2500	South Africa
+0389	01/01/1990	31/12/2500	Namibia
+0390	01/01/1976	31/12/1989	South Africa
+0391	01/01/1976	31/12/2500	Botswana    
+0393	01/01/1976	31/12/2500	Swaziland   
+0395	01/01/1976	31/12/2500	Lesotho     
+0400	01/01/1976	31/12/1994	United States   
+0400	01/01/1995	31/12/2500	United States
+0404	01/01/1976	31/12/2500	Canada      
+0406	01/01/1976	31/12/2500	Greenland   
+0408	01/01/1976	31/12/2500	St Pierre and Miquelon
+0412	01/01/1976	31/12/2500	Mexico
+0413	01/01/1976	31/12/2500	Bermuda
+0416	01/01/1976	31/12/2500	Guatemala   
+0421	01/01/1976	31/12/2500	Belize      
+0424	01/01/1976	31/12/2500	Honduras    
+0428	01/01/1976	31/12/2500	El Salvador 
+0432	01/01/1976	31/12/2500	Nicaragua   
+0436	01/01/1976	31/12/2500	Costa Rica  
+0442	01/01/1981	31/12/2500	Panama      
+0446	01/01/1987	31/12/2500	Anguilla    
+0448	01/01/1976	31/12/2500	Cuba        
+0449	01/01/1986	31/12/2500	St Kitts and Nevis
+0452	01/01/1976	31/12/2500	Haiti       
+0453	01/01/1976	31/12/2500	Bahamas     
+0454	01/01/1976	31/12/2500	Turks and Caicos islands
+0456	01/01/1976	31/12/2500	Dominican Republic
+0457	01/01/1976	31/12/2500	Virgin Islands, United States
+0458	01/01/1976	31/12/1996	Guadeloupe  
+0459	01/01/1983	31/12/2500	Antigua and Barbuda
+0460	01/01/1980	31/12/2500	Dominica    
+0461	01/01/1987	31/12/1994	British Virgin islands
+0462	01/01/1976	31/12/1996	Martinique  
+0463	01/01/1976	31/12/2500	Cayman islands
+0464	01/01/1976	31/12/2500	Jamaica     
+0465	01/01/1980	31/12/2500	St Lucia    
+0466	01/01/2013	31/12/2500	Saint Barthélemy
+0467	01/01/1980	31/12/2500	St Vincent and the Grenadines
+0468	01/01/1995	31/12/2500	Virgin Islands, British
+0469	01/01/1976	31/12/2500	Barbados    
+0470	01/01/1995	31/12/2500	Montserrat
+0472	01/01/1976	31/12/2500	Trinidad and Tobago
+0473	01/01/1976	31/12/2500	Grenada     
+0474	01/01/1987	31/12/2500	Aruba       
+0475	01/01/2013	31/12/2500	Curaçao
+0477	01/01/2013	31/12/2500	Bonaire, Sint Eustatius and Saba
+0478	01/01/1987	31/12/2012	Netherlands Antilles 
+0479	01/01/2013	31/12/2500	Sint Maarten (Dutch part)
+0480	01/01/1976	31/12/2500	Colombia    
+0484	01/01/1976	31/12/2500	Venezuela, Bolivarian Republic of
+0488	01/01/1976	31/12/2500	Guyana
+0492	01/01/1976	31/12/2500	Suriname
+0496	01/01/1976	31/12/1996	French Guiana  
+0500	01/01/1976	31/12/2500	Ecuador     
+0504	01/01/1976	31/12/2500	Peru        
+0508	01/01/1976	31/12/2500	Brazil      
+0512	01/01/1976	31/12/2500	Chile       
+0516	01/01/1976	31/12/2500	Bolivia
+0520	01/01/1976	31/12/2500	Paraguay    
+0524	01/01/1976	31/12/2500	Uruguay     
+0528	01/01/1976	31/12/2500	Argentina   
+0529	01/01/1976	31/12/1991	Falkland Islands (Malvinas)
+0529	01/01/1992	31/12/2500	Falkland Islands (Malvinas)
+0600	01/01/1976	31/12/2500	Cyprus      
+0604	01/01/1976	31/12/2500	Lebanon     
+0608	01/01/1976	31/12/2500	Syrian Arab Republic
+0612	01/01/1976	31/12/2500	Iraq
+0616	01/01/1976	31/12/2500	Iran, Islamic Republic of
+0624	01/01/1976	31/12/1994	Israel      
+0624	01/01/1995	31/12/2500	Israel
+0625	01/01/1995	31/12/2500	Occupied palestinian Territory
+0626	01/01/2001	31/12/2500	Timor-Leste
+0628	01/01/1976	31/12/2500	Jordan      
+0632	01/01/1976	31/12/2500	Saudi Arabia
+0636	01/01/1976	31/12/2500	Kuwait      
+0640	01/01/1976	31/12/2500	Bahrain     
+0644	01/01/1976	31/12/2500	Qatar       
+0647	01/01/1976	31/12/2500	United Arab Emirates
+0649	01/01/1976	31/12/2500	Oman        
+0652	01/01/1976	31/12/1990	North Yemen 
+0653	01/01/1991	31/12/2500	Yemen       
+0656	01/01/1976	31/12/1990	South Yemen 
+0660	01/01/1976	31/12/2500	Afghanistan 
+0662	01/01/1976	31/12/2500	Pakistan    
+0664	01/01/1976	31/12/2500	India       
+0666	01/01/1976	31/12/2500	Bangladesh  
+0667	01/01/1976	31/12/2500	Maldives    
+0669	01/01/1976	31/12/2500	Sri Lanka   
+0672	01/01/1976	31/12/2500	Nepal       
+0675	01/01/1976	31/12/2500	Bhutan      
+0676	01/01/1976	31/12/2500	Myanmar     
+0680	01/01/1976	31/12/2500	Thailand    
+0684	01/01/1976	31/12/2500	Lao People’s Democratic Republic
+0690	01/01/1977	31/12/2500	Viet Nam
+0696	01/01/1976	31/12/2500	Cambodia    
+0700	01/01/1977	31/12/2500	Indonesia
+0701	01/01/1976	31/12/2500	Malaysia    
+0703	01/01/1976	31/12/2500	Bruneï Darussalam
+0706	01/01/1976	31/12/2500	Singapore
+0708	01/01/1976	31/12/2500	Philippines 
+0716	01/01/1976	31/12/2500	Mongolia    
+0720	01/01/1976	31/12/2500	China       
+0724	01/01/1976	31/12/2500	Korea,  Democratic People’'s Republic of
+0728	01/01/1976	31/12/2500	Korea,  Republic of
+0732	01/01/1976	31/12/2500	Japan       
+0736	01/01/1976	31/12/2500	Taiwan      
+0740	01/01/1976	31/12/2500	Hong Kong   
+0743	01/01/1976	31/12/2500	Macao       
+0800	01/01/1976	31/12/2500	Australia   
+0801	01/01/1976	31/12/2500	Papua New Guinea
+0802	01/01/1976	31/12/2000	Australian Oceania
+0803	01/01/1976	31/12/2500	Nauru       
+0804	01/01/1976	31/12/2500	New Zealand 
+0806	01/01/1980	31/12/2500	Solomon Islands
+0807	01/01/1980	31/12/2500	Tuvalu      
+0808	01/01/1976	31/12/1991	American Oceania
+0809	01/01/1976	31/12/2500	New Caledonia
+0810	01/01/1992	31/12/1993	American Oceania 
+0810	01/01/1994	31/12/1994	American Oceania 
+0810	01/01/1995	31/12/2000	American Oceania 
+0811	01/01/1976	31/12/2500	Wallis and Futuna
+0812	01/01/1981	31/12/2500	Kiribati    
+0813	01/01/1981	31/12/2500	Pitcairn    
+0814	01/01/1976	31/12/2000	New Zealand Oceania 
+0815	01/01/1976	31/12/2500	Fiji        
+0816	01/01/1976	31/12/2500	Vanuatu     
+0817	01/01/1976	31/12/2500	Tonga       
+0819	01/01/1976	31/12/2500	Samoa
+0820	01/01/1994	31/12/2500	Northern Mariana Islands
+0822	01/01/1976	31/12/2500	French Polynesia
+0823	01/01/1992	31/12/2500	Micronesia,  Federated States of
+0824	01/01/1992	31/12/2500	Marshall islands
+0825	01/01/1995	31/12/2500	Palau
+0830	01/01/2001	31/12/2500	American Samoa
+0831	01/01/2001	31/12/2500	Guam
+0832	01/01/2001	31/12/2500	United States Minor Outlying islands
+0833	01/01/2001	31/12/2500	Cocos Islands (or Keeling Islands)
+0834	01/01/2001	31/12/2500	Christmas Island
+0835	01/01/2001	31/12/2500	Heard Island and McDonald Islands
+0836	01/01/2001	31/12/2500	Norfolk Island
+0837	01/01/2001	31/12/2500	Cook Islands
+0838	01/01/2001	31/12/2500	Niue
+0839	01/01/2001	31/12/2500	Tokelau
+0890	01/01/1976	31/12/1991	Polar Region
+0890	01/01/1992	31/12/2000	Polar Region
+0891	01/01/2001	31/12/2500	Antarctica
+0892	01/01/2001	31/12/2500	Bouvet Island
+0893	01/01/2001	31/12/2500	South Georgia and South Sandwich Islands
+0894	01/01/2001	31/12/2500	French Southern Territories
+0950	01/01/1976	31/12/1992	Stores and Provisions
+0950	01/01/1999	31/12/2500	Stores and Provisions
+0951	01/01/1993	31/12/1998	Stores and Provisions, Intra
+0951	01/01/1999	31/12/2500	Stores and provisions within the framework of intra-EU trade
+0952	01/01/1993	31/12/1998	Stores and Provisions, Extra
+0952	01/01/1999	31/12/2500	Stores and provisions within the framework of trade with third countries
+0955	01/01/2013	31/12/2500	High seas
+0958	01/01/1976	31/12/1992	Countries and territories not determined
+0958	01/01/1993	31/12/2500	Countries and territories not specified
+0959	01/01/1993	31/12/2500	Countries and territories not specified within the framework of intra-EU trade
+0960	01/01/1993	31/12/2500	Countries and territories not specified within the framework of trade with third countries
+0975	01/01/1976	31/12/1993	Secret, Intra
+0976	01/01/1976	31/12/1993	Secret, Extra
+0977	01/01/1976	31/12/2500	Countries and territories not specified for commercial or military reasons
+0978	01/01/1994	31/12/2500	Countries and territories not specified for commercial or military reasons in the framework of intra-EU trade
+0979	01/01/1994	31/12/2500	Countries and territories not specified for commercial or military reasons in the framework of trade with third countries
+Z999	01/01/1976	31/12/2500	No data
+ZZZZ	01/01/1976	31/12/2500	Not determined
